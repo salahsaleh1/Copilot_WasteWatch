@@ -33,6 +33,9 @@ This agent removes that friction entirely.
 
 3. Results are delivered instantly—accurate and ready for digital auditing.
 
+<img width="690" height="1036" alt="calculate" src="https://github.com/user-attachments/assets/de8beb54-7776-438d-bd2f-55a827c03619" />
+
+
 ---
 
 ## ⏱️ Real Impact
