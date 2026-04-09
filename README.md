@@ -54,4 +54,17 @@ This automated approach transforms low-value manual tasks into a streamlined dig
 
 
 ## Demo
+Let us use below images to calculate how much quantity is Aqueous and how much quantity is Organic:
+![New1](https://github.com/user-attachments/assets/a962723b-35e1-4d2e-a29d-ad78ab504013)
+
+---
+
+![New2](https://github.com/user-attachments/assets/13636b9e-54c3-4c69-afd5-74d0118cc124)
+
+---
+
+![New3](https://github.com/user-attachments/assets/ab1967c7-af11-4b82-9db8-1c2d2946ae4f)
+
+
+
 
