@@ -54,16 +54,18 @@ This automated approach transforms low-value manual tasks into a streamlined dig
 
 
 ## Demo
-Let us use below images to calculate how much quantity is Aqueous and how much quantity is Organic:
-![New1](https://github.com/user-attachments/assets/a962723b-35e1-4d2e-a29d-ad78ab504013)
-
----
+Let us use below image to calculate how much quantity is Aqueous and how much quantity is Organic:
 
 ![New2](https://github.com/user-attachments/assets/13636b9e-54c3-4c69-afd5-74d0118cc124)
 
 ---
 
-![New3](https://github.com/user-attachments/assets/ab1967c7-af11-4b82-9db8-1c2d2946ae4f)
+From Image we can see on jar there is handwritten text which will help agent to calculate Aqueous and organic volumn. 
+In below demo video user upload photo of jar, Agent will take the photo and analyze it. Agent extract text from image and also analyze liquid quantity in jar. Type of liquid and quantity combined is used to calculate Aqueous and Organic volumn.
+
+---
+
+https://github.com/user-attachments/assets/36f3363a-c495-4154-a0f7-2a95f3aa7c6c
 
 
 
